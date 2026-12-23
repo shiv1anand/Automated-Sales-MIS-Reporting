@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+Reports/
+Logs/
+*.log
+PowerBI/cleaned_sales.csv
+~$*
+.vscode/
