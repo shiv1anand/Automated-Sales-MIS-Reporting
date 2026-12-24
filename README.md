@@ -142,15 +142,15 @@ runs and can be refreshed in Power BI.
 
 ### Executive Sales Overview
 
-![Sales Overview](PowerBI/overview.png)
+![Sales Overview](overview.png)
 
 ### Sales Growth Analysis
 
-![Growth Analysis](PowerBI/growth.png)
+![Growth Analysis](Growth.png)
 
 ### Payment Reconciliation
 
-![Reconciliation](PowerBI/reconciliation.png)
+![Reconciliation](payment.png)
 
 ## Project Workflow
 
